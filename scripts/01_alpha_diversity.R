@@ -1,4 +1,7 @@
 # Alpha diversity
+##https://bioconductor.posit.co/packages/3.24/bioc/vignettes/MicrobiotaProcess/inst/doc/MicrobiotaProcess.html
+##https://chiliubio.github.io/microeco_tutorial/
+
 # loading the library ----------
 
 library(ggplot2)
@@ -19,9 +22,6 @@ set.seed(123456789)
 ps2 <- readRDS("data/phyloseq_objects/ps2.rds")
 
 # conversion of ps2 to mpse (for analysis) and microeco table format (for checking tree)
-##https://bioconductor.posit.co/packages/3.24/bioc/vignettes/MicrobiotaProcess/inst/doc/MicrobiotaProcess.html
-##https://chiliubio.github.io/microeco_tutorial/
-
 mpseAll<- as.MPSE(ps2) # was used for alpha div analysis below
 
 mtpsAll <- phyloseq2meco(ps2) # was used only for checking tree consistency
