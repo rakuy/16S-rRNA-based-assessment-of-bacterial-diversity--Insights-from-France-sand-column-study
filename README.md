@@ -5,4 +5,4 @@ Codes were used for bacterial community analysis and figure generation. MinION-b
 Raw sequencing data are available in the NCBI SRA under BioProject accession: PRJNA1576614 with release data of 2027-01-31
 
 # R codes used for data analysis 
-1. 01_alpha_diversity.R: The code was used to calculate alpha diversity measures such as Faith's PD, Shannon diversity, and observed richness. Further, the code also includes calculation of median alpha diversity and interquartile range (IQR) summaries pooled across all time points.
+1. 01_alpha_diversity.R: The code was used to calculate alpha diversity measures from phyloseq object (converted to mpse table with MicrobiotaProcess R package). The alpha diverity measures included Faith's PD, Shannon diversity, and observed richness.
